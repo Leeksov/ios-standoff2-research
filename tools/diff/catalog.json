@@ -1,0 +1,39 @@
+{
+ "_comment": "Reference catalogue built from build 1.2.0 (183190.2). Job roles are matched to a new build by masked-byte hash, needle, then size. 'ref_0380' holds the addresses of the same code in the 0.38.0-era build documented in earlier public notes (code delta +0x4A533C).",
+ "reference_tag": "1.2.0",
+ "ref_0380": {
+  "name": "0.38.0 (earlier public notes)",
+  "fp_main": "0x280c878",
+  "cr_main": "0x284e0d8",
+  "pool_submit": "0x26ab50c",
+  "pool_recv": "0x280bf84"
+ },
+ "jobs": {
+  "0":  {"role": "stub0", "desc": "0x18-byte stub"},
+  "1":  {"role": "stub1", "desc": "0x18-byte stub"},
+  "2":  {"role": "stub2", "desc": "0x18-byte stub"},
+  "3":  {"role": "stub3", "desc": "0x18-byte stub"},
+  "4":  {"role": "fs_probe_pairs", "tag": 18, "fp": "B.D", "desc": "filesystem probe, Vec<{String,String}>"},
+  "5":  {"role": "file_xxh3", "tag": 4, "fp": "C.D", "cr": "H (list E)", "desc": "XXH3-64 of bundle files (data.unity3d in FP)"},
+  "6":  {"role": "objc_class_probe", "tag": 12, "cr": "B (list A)", "desc": "objc_getClass on server-supplied names"},
+  "7":  {"role": "cstring_scan_h5gg", "tag": 7, "fp": "D.J", "desc": "__TEXT,__cstring of every image scanned for a needle"},
+  "8":  {"role": "dlsym_probe", "tag": 13, "cr": "C (list B)", "desc": "dlsym + dladdr on server-supplied symbols"},
+  "9":  {"role": "bool_check_9", "tag": 17, "fp": "C.A", "desc": "bool"},
+  "10": {"role": "string_b_c", "tag": 15, "fp": "B.C", "desc": "String"},
+  "11": {"role": "string_b_a", "tag": 16, "fp": "B.A", "desc": "String (realpath of the executable dir)"},
+  "12": {"role": "u32_c_b", "tag": 3, "fp": "C.B", "desc": "u32"},
+  "13": {"role": "frida_tcp", "tag": 8, "fp": "D.C", "desc": "connect to 127.0.0.1:27042"},
+  "14": {"role": "u64_c_c", "tag": 2, "fp": "C.C", "desc": "u64 (21 on the emulator)"},
+  "15": {"role": "csops_flags", "tag": 21, "fp": "D.K", "desc": "csops(getpid) flags"},
+  "16": {"role": "path_probe_unlink", "tag": 14, "fp": "B.B", "desc": "path probe / unlink"},
+  "17": {"role": "sysctl_ptraced", "tag": 19, "fp": "D.B", "desc": "sysctl KERN_PROC P_TRACED"},
+  "18": {"role": "hooked_functions", "tag": 11, "fp": "D.I", "desc": "inline-hook check of 5 functions (stride 0x58)"},
+  "19": {"role": "environ_fnv", "tag": 1, "fp": "D.H", "cr": "D (list C)", "desc": "environ scan, names matched by FNV-1a"},
+  "20": {"role": "cstring_scan_substrate", "tag": 5, "fp": "D.F", "desc": "__TEXT,__cstring of every image scanned for a needle"},
+  "21": {"role": "cstring_scan_frida", "tag": 6, "fp": "D.G", "desc": "__TEXT,__cstring of every image scanned for a needle"},
+  "22": {"role": "code_sha512", "tag": 10, "fp": "D.D", "cr": "E", "desc": "SHA-512 of __TEXT sections of every in-bundle image"},
+  "23": {"role": "i32_d_a", "tag": 20, "fp": "D.A", "desc": "i32"},
+  "24": {"role": "image_blacklist", "tag": 9, "fp": "D.E", "cr": "G (list D)", "desc": "case-insensitive substring blacklist over image paths"},
+  "25": {"role": "task_extmod", "tag": 22, "cr": "F", "desc": "task_info(TASK_EXTMOD_INFO) counters"}
+ }
+}

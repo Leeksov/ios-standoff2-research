@@ -1,0 +1,5 @@
+[
+ [{"A": ["UIView", "ImGuiDrawView"], "B": ["MSHookFunction", "open"], "C": ["HOME", "DYLD_INSERT_LIBRARIES"], "D": ["UnityFramework"], "E": ["Info.plist", "Standoff2"]}, "nonce-1"],
+ [{"A": [], "B": [], "C": [], "D": ["HookKit"], "E": ["Data/data.unity3d", "does/not/exist"]}, "nonce-2"],
+ ["PT:{\"A\":\"x\",\"B\":11127940079698470258}", "malformed-inner"]
+]

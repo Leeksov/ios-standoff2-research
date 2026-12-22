@@ -1,0 +1,37 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Local-only scratch
+.claude/
+
+# Binaries / samples are not committed (see README "Disclaimer")
+*.ipa
+*.dylib
+*.so
+*.bin
+*.dat
+*.unity3d
+UnityFramework
+Standoff2
+*.i64
+*.idb
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.zip
+
+# IL2CPP dumps (regenerable)
+/dump/
+dump.cs
+il2cpp.h
+script.json
+stringliteral.json
+DummyDll/
+
+# Emulator / tool working outputs
+/build/
+/work/
+/runs/

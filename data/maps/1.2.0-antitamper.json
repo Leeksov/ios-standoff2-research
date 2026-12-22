@@ -1,0 +1,821 @@
+{
+"traps": [
+{
+"trap": "0x2b7ed40",
+"func": "0x2b7db94"
+},
+{
+"trap": "0x2b7eedc",
+"func": "0x2b7db94"
+},
+{
+"trap": "0x2b7f064",
+"func": "0x2b7db94"
+},
+{
+"trap": "0x2b7f1d8",
+"func": "0x2b7db94"
+},
+{
+"trap": "0x2b7f34c",
+"func": "0x2b7db94"
+},
+{
+"trap": "0x2b9b17c",
+"func": "0x2b7f374"
+},
+{
+"trap": "0x2b9b318",
+"func": "0x2b7f374"
+},
+{
+"trap": "0x2b9b4a8",
+"func": "0x2b7f374"
+},
+{
+"trap": "0x2b9b604",
+"func": "0x2b7f374"
+},
+{
+"trap": "0x2b9b778",
+"func": "0x2b7f374"
+},
+{
+"trap": "0x2b9b8ec",
+"func": "0x2b7f374"
+},
+{
+"trap": "0x2bc4e98",
+"func": "0x2ba9514"
+},
+{
+"trap": "0x2be2754",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be28c8",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be2a64",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be2c00",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be2d90",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be2f20",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be3094",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be3208",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be337c",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be34f0",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be3664",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be37d8",
+"func": "0x2bc510c"
+},
+{
+"trap": "0x2be526c",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be53e0",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be5554",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be56f0",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be5880",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be59f4",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be5b68",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be5cdc",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be5e98",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be600c",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be6180",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be62f4",
+"func": "0x2be3800"
+},
+{
+"trap": "0x2be7c30",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be7da4",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be7f18",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be80fc",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be828c",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be8400",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be8574",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be86e8",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be885c",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be89d0",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be8b44",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2be8cb8",
+"func": "0x2be631c"
+},
+{
+"trap": "0x2bea628",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2bea79c",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2bea910",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2beaaac",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2beac3c",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2beadb0",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2beaf24",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2beb098",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2beb20c",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2beb380",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2beb4f4",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2beb668",
+"func": "0x2be8ce0"
+},
+{
+"trap": "0x2c071c0",
+"func": "0x2beb690"
+},
+{
+"trap": "0x2c0735c",
+"func": "0x2beb690"
+},
+{
+"trap": "0x2c074e4",
+"func": "0x2beb690"
+},
+{
+"trap": "0x2c07658",
+"func": "0x2beb690"
+},
+{
+"trap": "0x2c077cc",
+"func": "0x2beb690"
+},
+{
+"trap": "0x2c23698",
+"func": "0x2c077f4"
+},
+{
+"trap": "0x2c23834",
+"func": "0x2c077f4"
+},
+{
+"trap": "0x2c239bc",
+"func": "0x2c077f4"
+},
+{
+"trap": "0x2c23b30",
+"func": "0x2c077f4"
+},
+{
+"trap": "0x2c23ca4",
+"func": "0x2c077f4"
+},
+{
+"trap": "0x2c23e18",
+"func": "0x2c077f4"
+},
+{
+"trap": "0x2c5b4fc",
+"func": "0x2c23e40"
+},
+{
+"trap": "0x2c5b698",
+"func": "0x2c23e40"
+},
+{
+"trap": "0x2c5b828",
+"func": "0x2c23e40"
+},
+{
+"trap": "0x2c5b984",
+"func": "0x2c23e40"
+},
+{
+"trap": "0x2c5baf8",
+"func": "0x2c23e40"
+},
+{
+"trap": "0x2c7a3a0",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7a518",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7a68c",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7a800",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7a974",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7ab14",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7acb4",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7ae44",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7afd4",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7b148",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7b2bc",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7b430",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7b5a4",
+"func": "0x2c5bb20"
+},
+{
+"trap": "0x2c7b72c",
+"func": "0x2c7b5cc"
+}
+],
+"hook_checks": [
+{
+"site": "0x2b7e324",
+"func": "0x2b7db94",
+"api": "lstat"
+},
+{
+"site": "0x2b7e574",
+"func": "0x2b7db94",
+"api": "task_threads"
+},
+{
+"site": "0x2b7e704",
+"func": "0x2b7db94",
+"api": "thread_get_state"
+},
+{
+"site": "0x2b7e8ec",
+"func": "0x2b7db94",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2b7eb28",
+"func": "0x2b7db94",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2b8c040",
+"func": "0x2b7f374",
+"api": "task_threads"
+},
+{
+"site": "0x2b8c1e0",
+"func": "0x2b7f374",
+"api": "thread_get_state"
+},
+{
+"site": "0x2b8c3e0",
+"func": "0x2b7f374",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2b8c48c",
+"func": "0x2b7f374",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2b8d088",
+"func": "0x2b7f374",
+"api": "getfsstat"
+},
+{
+"site": "0x2bb63dc",
+"func": "0x2ba9514",
+"api": "dladdr"
+},
+{
+"site": "0x2bd2484",
+"func": "0x2bc510c",
+"api": "task_threads"
+},
+{
+"site": "0x2bd2638",
+"func": "0x2bc510c",
+"api": "thread_get_state"
+},
+{
+"site": "0x2bd2854",
+"func": "0x2bc510c",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2bd2904",
+"func": "0x2bc510c",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2bd29fc",
+"func": "0x2bc510c",
+"api": "dyld_get_image_name"
+},
+{
+"site": "0x2bd2c74",
+"func": "0x2bc510c",
+"api": "task_threads"
+},
+{
+"site": "0x2bd2e24",
+"func": "0x2bc510c",
+"api": "thread_get_state"
+},
+{
+"site": "0x2bd3040",
+"func": "0x2bc510c",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2bd30f4",
+"func": "0x2bc510c",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2bd3250",
+"func": "0x2bc510c",
+"api": "strlen"
+},
+{
+"site": "0x2bd3794",
+"func": "0x2bc510c",
+"api": "dyld_get_image_name"
+},
+{
+"site": "0x2be3ac0",
+"func": "0x2be3800",
+"api": "task_threads"
+},
+{
+"site": "0x2be3c74",
+"func": "0x2be3800",
+"api": "thread_get_state"
+},
+{
+"site": "0x2be3e64",
+"func": "0x2be3800",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be3f04",
+"func": "0x2be3800",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be41fc",
+"func": "0x2be3800",
+"api": "getsectiondata"
+},
+{
+"site": "0x2be42dc",
+"func": "0x2be3800",
+"api": "dyld_get_image_header"
+},
+{
+"site": "0x2be44dc",
+"func": "0x2be3800",
+"api": "dyld_get_image_name"
+},
+{
+"site": "0x2be4590",
+"func": "0x2be3800",
+"api": "dyld_image_count"
+},
+{
+"site": "0x2be4930",
+"func": "0x2be3800",
+"api": "task_threads"
+},
+{
+"site": "0x2be4b14",
+"func": "0x2be3800",
+"api": "thread_get_state"
+},
+{
+"site": "0x2be4d08",
+"func": "0x2be3800",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be4dc4",
+"func": "0x2be3800",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be4ec8",
+"func": "0x2be3800",
+"api": "strlen"
+},
+{
+"site": "0x2be4fc0",
+"func": "0x2be3800",
+"api": "dyld_image_count"
+},
+{
+"site": "0x2be65dc",
+"func": "0x2be631c",
+"api": "task_threads"
+},
+{
+"site": "0x2be678c",
+"func": "0x2be631c",
+"api": "thread_get_state"
+},
+{
+"site": "0x2be697c",
+"func": "0x2be631c",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be6a1c",
+"func": "0x2be631c",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be6d14",
+"func": "0x2be631c",
+"api": "getsectiondata"
+},
+{
+"site": "0x2be6df4",
+"func": "0x2be631c",
+"api": "dyld_get_image_header"
+},
+{
+"site": "0x2be6fac",
+"func": "0x2be631c",
+"api": "dyld_get_image_name"
+},
+{
+"site": "0x2be706c",
+"func": "0x2be631c",
+"api": "dyld_image_count"
+},
+{
+"site": "0x2be7360",
+"func": "0x2be631c",
+"api": "task_threads"
+},
+{
+"site": "0x2be7510",
+"func": "0x2be631c",
+"api": "thread_get_state"
+},
+{
+"site": "0x2be7704",
+"func": "0x2be631c",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be77b8",
+"func": "0x2be631c",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be78b0",
+"func": "0x2be631c",
+"api": "strlen"
+},
+{
+"site": "0x2be7998",
+"func": "0x2be631c",
+"api": "dyld_image_count"
+},
+{
+"site": "0x2be8fa0",
+"func": "0x2be8ce0",
+"api": "task_threads"
+},
+{
+"site": "0x2be9150",
+"func": "0x2be8ce0",
+"api": "thread_get_state"
+},
+{
+"site": "0x2be9340",
+"func": "0x2be8ce0",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be93e0",
+"func": "0x2be8ce0",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2be96dc",
+"func": "0x2be8ce0",
+"api": "getsectiondata"
+},
+{
+"site": "0x2be97bc",
+"func": "0x2be8ce0",
+"api": "dyld_get_image_header"
+},
+{
+"site": "0x2be995c",
+"func": "0x2be8ce0",
+"api": "dyld_get_image_name"
+},
+{
+"site": "0x2be9a1c",
+"func": "0x2be8ce0",
+"api": "dyld_image_count"
+},
+{
+"site": "0x2be9d10",
+"func": "0x2be8ce0",
+"api": "task_threads"
+},
+{
+"site": "0x2be9ec0",
+"func": "0x2be8ce0",
+"api": "thread_get_state"
+},
+{
+"site": "0x2bea0b4",
+"func": "0x2be8ce0",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2bea168",
+"func": "0x2be8ce0",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2bea260",
+"func": "0x2be8ce0",
+"api": "strlen"
+},
+{
+"site": "0x2bea348",
+"func": "0x2be8ce0",
+"api": "dyld_image_count"
+},
+{
+"site": "0x2bf8300",
+"func": "0x2beb690",
+"api": "objc_getClass"
+},
+{
+"site": "0x2bf8558",
+"func": "0x2beb690",
+"api": "task_threads"
+},
+{
+"site": "0x2bf86e4",
+"func": "0x2beb690",
+"api": "thread_get_state"
+},
+{
+"site": "0x2bf890c",
+"func": "0x2beb690",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c06fd4",
+"func": "0x2beb690",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c14470",
+"func": "0x2c077f4",
+"api": "dlsym"
+},
+{
+"site": "0x2c146c8",
+"func": "0x2c077f4",
+"api": "task_threads"
+},
+{
+"site": "0x2c1487c",
+"func": "0x2c077f4",
+"api": "thread_get_state"
+},
+{
+"site": "0x2c14aa4",
+"func": "0x2c077f4",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c1573c",
+"func": "0x2c077f4",
+"api": "dladdr"
+},
+{
+"site": "0x2c234ac",
+"func": "0x2c077f4",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c3de98",
+"func": "0x2c23e40",
+"api": "task_threads"
+},
+{
+"site": "0x2c3e04c",
+"func": "0x2c23e40",
+"api": "thread_get_state"
+},
+{
+"site": "0x2c3e264",
+"func": "0x2c23e40",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c3e314",
+"func": "0x2c23e40",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c6935c",
+"func": "0x2c5bb20",
+"api": "task_threads"
+},
+{
+"site": "0x2c69524",
+"func": "0x2c5bb20",
+"api": "thread_get_state"
+},
+{
+"site": "0x2c69730",
+"func": "0x2c5bb20",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c697dc",
+"func": "0x2c5bb20",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c698e8",
+"func": "0x2c5bb20",
+"api": "dyld_get_image_name"
+},
+{
+"site": "0x2c69b84",
+"func": "0x2c5bb20",
+"api": "task_threads"
+},
+{
+"site": "0x2c69d4c",
+"func": "0x2c5bb20",
+"api": "thread_get_state"
+},
+{
+"site": "0x2c69f58",
+"func": "0x2c5bb20",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c6a014",
+"func": "0x2c5bb20",
+"api": "vm_deallocate"
+},
+{
+"site": "0x2c6a1f4",
+"func": "0x2c5bb20",
+"api": "dyld_get_image_vmaddr_slide"
+},
+{
+"site": "0x2c6a2d4",
+"func": "0x2c5bb20",
+"api": "dyld_get_image_header"
+},
+{
+"site": "0x2c6a3c0",
+"func": "0x2c5bb20",
+"api": "dyld_get_image_name"
+}
+]
+}

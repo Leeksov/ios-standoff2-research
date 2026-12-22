@@ -1,0 +1,5 @@
+capstone>=5.0
+unicorn>=2.0
+pycryptodome>=3.15
+xxhash>=3.0
+chomper>=0.3
