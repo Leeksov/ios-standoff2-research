@@ -89,7 +89,7 @@ Vtable idx 0-3 (0x2b549b4/cc/e4, 0x2b54a14) are NOT jobs: they are serde `Visito
 - Proven: r4 (force /var S_IFLNK) -> B.C="/var"; r5 (force /var/stash/usr/include) -> B.C="/var/stash/usr/include".
 
 ### Job 11 — JB path existence (B.A)  0x2b625f8 (0x1af8c, CFF/junk heavy)
-- Input from main: `Vec<String>` of **127 paths** (decrypted by main), full list `data/maps/1.2.0-strings.json` (job 11 list) (order fixed across runs). Includes decoys
+- Input from main: `Vec<String>` of **127 paths** (decrypted by main), full list `data/maps/1.2.0-job11-paths.json` (captured from the genuine decode in emulation; order fixed across runs). Includes the jokes
   `https://www.youtube.com/watch?v=dQw4w9WgXcQ` (first) and `1000$ anticheat`, and as the **last entry the app bundle dir** (realpath, `/private/var/containers/Bundle/Application/<UUID>/Standoff2.app`) = canary.
 - Loop @0x2b6f064: `access(path, F_OK)` via **direct SVC 33** @0x2b6f0dc; first path with result 0 is returned (tag 0x10). No hit -> empty String.
 - Large body = inlined junk: builds/drops a 0x300-byte list of random strings (same template as job23; `eor x5,x5,x5` black_box).

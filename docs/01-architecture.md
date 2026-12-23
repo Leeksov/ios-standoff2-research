@@ -82,7 +82,9 @@ for jobs 5 and 11.
   each arm, so the order is fixed at compile time. Constants: [02 §5](02-fp-report-pipeline.md).
 - **Strings:** `goldberg_string!` plus compiler folding into immediates; the blob pointer is
   hidden behind one of 307 small offset functions (`ptr + uxth(f(key))`, not part of
-  goldberg). ~165 unique strings, ~135 of them decoys that are decoded and discarded
+  goldberg). The static V1 pass recovers ~37 real plaintexts; the job-11 jailbreak path
+  list (127 entries) is a keyed blob table that V1 does not cover and is decrypted by
+  emulation (`data/maps/1.2.0-job11-paths.json`). Only 4 genuine decoys
   (`data/maps/1.2.0-strings.json`).
 - **Integers / syscall numbers:** `goldberg_int!` style folding; every direct `svc #0`
   loads `x16 = *(u32 *)(rodata + uxth(helper(key)))`.

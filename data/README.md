@@ -9,6 +9,7 @@ named by the tag.
 | `maps/<tag>-jobs.json` | job vtables with role, report field and tag ([01 §2](../docs/01-architecture.md#2-job-pool)); recv tag → slot tables |
 | `maps/<tag>-funcs.json` | every function of the Warden range: address, size, masked-bytes hash, callees; used for cross-build matching |
 | `maps/<tag>-svc.json` | all `svc #0` sites: block, helper, key, static / emulated number, final syscall name ([01 §3](../docs/01-architecture.md#3-obfuscation)) |
+| `maps/<tag>-job11-paths.json` | job 11 `Vec<String>` of 127 jailbreak/tweak/Frida paths, captured from the genuine Rust decode in emulation (the keyed blob table that the static strings pass cannot decode) ([03 job 11](../docs/03-jobs-small.md)) |
 | `maps/<tag>-strings.json` | every string use site (helper, blob, length, plaintext, decoy flag) and the unique-string summary; 7 sites of 1.2.0 were corrected by hand ([08 §6](../docs/08-static-closeout.md)) |
 | `maps/<tag>-antitamper.json` | the 90 crash traps and 91 inline-hook check sites ([04](../docs/04-detectors-anti-tamper.md)) |
 | `maps/<tag>-cff-order.txt` | goldberg state constants of the FP main and the recovered job order ([02 §5](../docs/02-fp-report-pipeline.md)) |

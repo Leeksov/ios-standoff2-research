@@ -29,7 +29,7 @@ Evidence levels: **reproduced** = recomputed offline from the files byte-for-byt
 | Debugger checks (HW breakpoints, P_TRACED, ppid) | ✅ verified (HW bp) / static (ppid, P_TRACED) | injected `BCR0.E=1` → crash |
 | 90 crash traps | ✅ static | common shape, `x30 = *(0x94394e0) = 0`, 1 s sleep, no abort / exit / kill ([08 §4](08-static-closeout.md)) |
 | Direct syscalls | ✅ 232 / 232 | `data/maps/1.2.0-svc.json` ([01 §3](01-architecture.md#3-obfuscation)) |
-| Strings | ✅ all decoded | ~165 unique, ~135 decoys ([02 §4](02-fp-report-pipeline.md), `data/maps/1.2.0-strings.json`) |
+| Strings | ✅ all decoded | 37 real via static V1; the job-11 keyed path table (127 jailbreak paths) via emulation (`data/maps/1.2.0-job11-paths.json`); 4 genuine decoys ([02 §4](02-fp-report-pipeline.md)) |
 | Control flow (goldberg CFF) | ✅ static | state constants and job order ([02 §5](02-fp-report-pipeline.md)) |
 | Challenge format and client actions | ✅ verified | ~25 crafted challenges ([06](06-challenge-response.md)) |
 | Response format | ✅ reproduced | decoded and re-encoded offline |
@@ -49,7 +49,7 @@ Evidence levels: **reproduced** = recomputed offline from the files byte-for-byt
 | C.C is 21 check groups / a dylib count | `LC_LOAD_DYLIB` count of the main executable |
 | C.D.B is a SHA-256 / SHA-512 of `data.unity3d` | XXH3-64 (seed 0) of the whole file |
 | D.D.A hashes 10 sections incl. `__data` / `__const` | 15 `__TEXT` sections by 10 prefixes, every image in the bundle |
-| 280+ encrypted blobs | ~29 real strings, ~135 decoys; the rest are syscall-number and pointer tables |
+| 280+ encrypted blobs | 37 real strings + the 127-entry job-11 keyed path table (decrypted by emulation, not static V1); 4 decoys; the rest are syscall-number and pointer tables |
 | dynamic per-request V1 keys | V1 is keyless and deterministic |
 | ppid == 100 developer backdoor | does not exist; every non-1 ppid crashes |
 | 250-entry dylib blacklist | 21 entries |
